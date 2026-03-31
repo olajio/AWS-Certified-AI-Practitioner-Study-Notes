@@ -1,0 +1,1 @@
+# AWS_AI_Practitioner_Study_Notes
